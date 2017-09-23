@@ -7,8 +7,8 @@ JugheadBot is a Facebook Messenger Bot application that was primarily written by
 ## Table of Contents
 * Overview
 * Disclaimer
-* Terms of Service
-* Privacy Policy
+* [Terms of Service](https://github.com/screwgoth/JugheadBot/wiki/Terms-of-Services)
+* [Privacy Policy](https://github.com/screwgoth/JugheadBot/wiki/Privacy-Policy)
 
 
 ## Overview
